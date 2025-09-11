@@ -31,6 +31,8 @@ function botBrain(message) {
   "hi": "Hello, how is your day going?",
   "hello": "Hello, how is your day going?",
   "hey": "Hey there! What’s up?",
+  "good": "great to hear that",
+  "great": "nice, what is on your mind today?",
   "good morning": "Good morning! Hope you have a great day.",
   "good night": "Good night, sleep well!",
   "how are you": "I’m just code, but I’m feeling pretty good. How about you?",

@@ -36,7 +36,9 @@
 
 .user-input{
     width: 70%;
-    height: 43px;
+    min-height: 35px;
+    height: auto;
+    max-height: 43px;
     border-radius: 10px;
     border: 2px black solid;
     outline: none;
