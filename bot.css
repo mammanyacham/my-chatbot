@@ -51,6 +51,11 @@
     margin-right: 30px;
 }
 
+.user-input::placeholder{
+    color: gray;
+    opacity: 0.5;
+}
+
 .send-button{
     width: 4em;
     height: 4em;
